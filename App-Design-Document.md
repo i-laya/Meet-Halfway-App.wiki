@@ -72,10 +72,8 @@ _finishing a usable build_
 
 #### Week 5
 _starting the polish_
-* Work on UI and UX.
-
-#### Week 6
 _submitting to the App Store_
-* [goals for the week, should be finishing the polish -- demo day on Saturday!]
+* Work on UI and UX. Finish up app and ship to app store. Demo day on Saturday!
+
 
 [Back to top ^](#)
