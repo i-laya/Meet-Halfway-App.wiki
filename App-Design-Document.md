@@ -22,13 +22,13 @@ Welcome to the Meet-Halfway-App wiki!
 ### App Design
 
 #### Objective
-[explain the goal of the app]
+Location-based meet up app which finds a reasonable midpoint area between two people where they could grab a meal, watch a sports game, or just hang out/ meet up in an ideal location not too far from either of them. Usually, people have had to check yelp, maps, google, or multiple other platforms to gather all the factors to take into account to meet up. MeetHalfway makes meeting up much more efficient, quick, and easy since all the information needed will be displayed within one app by accessing APIs and using them within MeetHalfway-specific features.
 
 #### Audience
-[who is this app targeting?]
+This app targets people who are trying to find a good midpoint area to meet. I'm targeting users in a wide range from high school to however old, yet mainly people who live big suburbs or cities. I'm expecting them to use the app when they want to catch up but don't yet know where. 
 
 #### Experience
-[how will your users interact with this app?]
+The user will open the app with the intention of finding a midpoint location once they have their both their own location and the other person's location. They will then input the two addresses and a midpoint area listing optimal locations will appear. From that information, the user will be free to choose from a much smaller amount of choices.
 
 [Back to top ^](#)
 
@@ -37,21 +37,17 @@ Welcome to the Meet-Halfway-App wiki!
 ### Technical
 
 #### Screens
-* [list the different screens used in the app]
+* The first screen will allow you to input both addresses of the two people (you and said friend). The next screen will give you options for whether you want a sports bar, restaurant, coffee place, etc. The next screen will show a map with both the people's location and also the midpoint area for locations. Once that is clicked in, the list of locations and information about them will appear.
 
 #### External services
-* [list which APIs or external services will your app use?]
+* I will be using Yelp's API and the Apple MapKit, but maybe the Google Maps API instead. I might access Facebook for user information.
 
 #### Views, View Controllers, and other Classes
 * Views
-  * [list all views you will need]
-* View Controllers
-  * [list all view controllers you will need]
-* Other Classes
-  * [list any other classes you will need]
+  * View of App Logo, View of Address Input Screen, View of location/time Preferences Screen, View of Map, View of list of locations
 
 #### Data models
-* [list all Parse data models your app will need]
+* I will need to store the addresses and potential accounts.
 
 [Back to top ^](#)
 
@@ -62,21 +58,21 @@ Welcome to the Meet-Halfway-App wiki!
 
 #### Week 1
 _planing your app_
-* [goals for the week]
+* Create all view controls and outline for their designs. Gather all APIs I need to use.
 
 #### Week 2
 _finishing a usable build_
-* [goals for the week, should be finishing a usable app]
+* Be able to input addresses and find a midpoint location on a map. 
 
 #### Week 3
-* [goals for the week]
+* Be able to create user accounts. Be able to find and display list of locations.
 
 #### Week 4
-* [goals for the week, should be finishing all core features]
+* Try to get everything to be working without bugs.
 
 #### Week 5
 _starting the polish_
-* [goals for the week]
+* Work on UI and UX.
 
 #### Week 6
 _submitting to the App Store_
